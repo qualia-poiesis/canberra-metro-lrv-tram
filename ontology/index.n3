@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/canberra-metro-lrv-tram> a poiesis:EngineeredArtefact ;
+    dct:title "Canberra Metro light rail vehicle" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/canberra-metro-lrv-tram#artefact> .
