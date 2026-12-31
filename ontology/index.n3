@@ -1,6 +1,18 @@
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/canberra-metro-lrv-tram> a poiesis:EngineeredArtefact ;
-    dct:title "Canberra Metro light rail vehicle" ;
-    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/canberra-metro-lrv-tram#artefact> .
+<https://ns.civics.au/entities/canberra-metro-lrv-tram> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Canberra Light Rail Vehicle Tram" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetClass "rail_tram" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "steel_rail_wheel_contact_datum_m64" ;
+    qualia:stratumL1 "skl2_articulated_bogie_gangway_pantograph_tree" ;
+    qualia:stratumL2 "air_suspension_and_regen_traction_curve" ;
+    qualia:stratumL3 "aluminium_carbody_laminated_glass_elastomer" ;
+    qualia:stratumL4 "step_free_cabin_hvac_and_accessibility_bus" ;
+    qualia:stratumL5 "track_gauge_catenary_and_platform_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_pbr_and_750v_dc_emf" .

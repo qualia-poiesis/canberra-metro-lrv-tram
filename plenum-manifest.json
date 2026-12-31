@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/canberra-metro-lrv-tram",
+  "@id": "https://ns.civics.au/entities/canberra-metro-lrv-tram",
   "slug": "canberra-metro-lrv-tram",
   "title": "Canberra Metro light rail vehicle",
   "source_repo": "poiesis",
