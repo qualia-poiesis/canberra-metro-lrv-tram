@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 2.869502544403076,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1562944,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_canberra-metro-lrv-tram_80okmw_9\\canberra-metro-lrv-tram-pbr.10d",
+    "path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-lrv-tram\\dist\\canberra-metro-lrv-tram-pbr.10d",
     "sha256": "158c23bfa998a1e0e0761c83ebe1b3b752ae9eaef25d52820f22d4f976c69bcb"
   },
   "textures": {
     "asset_key": "outputs/canberra-metro-lrv-tram-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_canberra-metro-lrv-tram_80okmw_9\\stage\\canberra-metro-lrv-tram.hmc",
-    "hmc_sha256": "28b0b4fa26192f18711748f5f6b3b6b97fce3ee42d07501a4569360ee7c548f6",
+    "hmc_path": "C:\\github\\poiesis\\canberra-metro-lrv-tram\\dist\\canberra-metro-lrv-tram.hmc",
+    "hmc_sha256": "3699d9ca8ca4a91563ad555435c9cff241de9d8b08fa769b1b4fcec855e08571",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4880029,
+      "bytes": 704337,
       "camera_distance_applied": 2.869502544403076,
       "camera_distance_requested": 2.869502544403076,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "5e64b6e47637d99221e936d146f2bce9a544d05442c4c677a46ef79c4bebd632",
-      "width": 2048
+      "height": 768,
+      "sha256": "961033aacbd982055334de9ddc85c83a49093d754591400e42e00648c2ed9bf5",
+      "width": 768
     },
     {
-      "bytes": 4803048,
+      "bytes": 687188,
       "camera_distance_applied": 2.869502544403076,
       "camera_distance_requested": 2.869502544403076,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "7e5aaa96ebdc524748afbccebda00333d846cf00ffd9a8108f3ebe96cd3dece1",
-      "width": 2048
+      "height": 768,
+      "sha256": "34c6657d934ffcd6dfc7a5e060fb563105126cfcb3c54cbaf34a908082e41620",
+      "width": 768
     },
     {
-      "bytes": 4758068,
+      "bytes": 678044,
       "camera_distance_applied": 2.869502544403076,
       "camera_distance_requested": 2.869502544403076,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "c76af775259926d11a04856970b231241c58339c84cbe8f22cae9e4afbca6e56",
-      "width": 2048
+      "height": 768,
+      "sha256": "6ad906faa37c657186c2e6f51730f4fd0fb3598ce47437dd2425a5382cf491e8",
+      "width": 768
     }
   ]
 }
