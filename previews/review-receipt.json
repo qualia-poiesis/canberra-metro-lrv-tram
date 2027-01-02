@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1562944,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-lrv-tram\\dist\\canberra-metro-lrv-tram-pbr.10d",
+    "path": "canberra-metro-lrv-tram/dist/canberra-metro-lrv-tram-pbr.10d",
     "sha256": "158c23bfa998a1e0e0761c83ebe1b3b752ae9eaef25d52820f22d4f976c69bcb"
   },
   "textures": {
     "asset_key": "outputs/canberra-metro-lrv-tram-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\poiesis\\canberra-metro-lrv-tram\\dist\\canberra-metro-lrv-tram.hmc",
+    "hmc_path": "canberra-metro-lrv-tram/dist/canberra-metro-lrv-tram.hmc",
     "hmc_sha256": "3699d9ca8ca4a91563ad555435c9cff241de9d8b08fa769b1b4fcec855e08571",
     "requested": 2,
     "resident": 2
